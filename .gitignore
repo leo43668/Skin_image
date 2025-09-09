@@ -1,0 +1,18 @@
+# Virtual environments
+venv/
+backend/venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Database
+*.sqlite3
+
+# Environment variables
+.env
+.env.local
+
+# Node modules (for your frontend)
+node_modules/
